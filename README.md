@@ -82,7 +82,7 @@ npm test            # core tests, plus proof that an every-scenario run finds al
 npm run demo        # one every-scenario run; see the printed run folder (exits 1: the planted bugs are on)
 ```
 
-A run writes `summary.md` in its run folder. The start of the one from 20 November 2026, in [`demo/sim/runs/`](demo/sim/runs/):
+A run writes `summary.md` in its run folder. The start of the one from 20 November 2026, in `demo/sim/runs/` (written by `npm run demo`; run folders are not committed):
 
 ```
 Untriaged violations: 9 · known gaps: 1 · observed-only: 1 · passes: 19
